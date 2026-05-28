@@ -1909,7 +1909,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -1944,7 +1944,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -1979,7 +1979,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2020,7 +2020,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2055,7 +2055,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2096,7 +2096,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2137,7 +2137,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2178,7 +2178,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2219,7 +2219,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2275,7 +2275,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2316,7 +2316,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2351,7 +2351,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2386,7 +2386,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2427,7 +2427,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2468,7 +2468,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2524,7 +2524,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2580,7 +2580,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2615,7 +2615,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2656,7 +2656,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2691,7 +2691,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2732,7 +2732,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2767,7 +2767,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2808,7 +2808,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2843,7 +2843,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2892,7 +2892,7 @@
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "len",
           "kind": "constant"
         }
@@ -2924,7 +2924,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -2965,7 +2965,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3000,7 +3000,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3035,7 +3035,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3070,7 +3070,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3079,7 +3079,7 @@
       "tsSymbol": "model",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "model",
           "kind": "constant"
         }
@@ -3111,7 +3111,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3146,7 +3146,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3181,7 +3181,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3200,17 +3200,17 @@
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "ent",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "ent",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "ent",
           "kind": "constant"
         }
@@ -3242,7 +3242,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3277,7 +3277,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3318,7 +3318,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3353,7 +3353,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3404,7 +3404,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3445,7 +3445,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3486,7 +3486,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3521,7 +3521,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3530,7 +3530,7 @@
       "tsSymbol": "V_AddLight",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "V_AddLight",
           "kind": "function"
         }
@@ -3562,7 +3562,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3597,7 +3597,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3643,7 +3643,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3652,7 +3652,7 @@
       "tsSymbol": "V_AddLight",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "V_AddLight",
           "kind": "function"
         }
@@ -3684,7 +3684,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3693,7 +3693,7 @@
       "tsSymbol": "V_AddLight",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "V_AddLight",
           "kind": "function"
         }
@@ -3725,7 +3725,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3760,7 +3760,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3795,7 +3795,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3804,7 +3804,7 @@
       "tsSymbol": "CL_CalcViewValues",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "CL_CalcViewValues",
           "kind": "function"
         }
@@ -3836,7 +3836,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3871,7 +3871,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3895,12 +3895,12 @@
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "oldframe",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "oldframe",
           "kind": "constant"
         }
@@ -3932,7 +3932,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -3941,12 +3941,12 @@
       "tsSymbol": "delta",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "delta",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "delta",
           "kind": "constant"
         }
@@ -3978,7 +3978,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -4013,7 +4013,7 @@
         "packages/client/src/cl_ents.ts",
         "packages/client/src/cl_parse.ts",
         "packages/client/src/refresh.ts",
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_pred.ts",
         "packages/client/src/cl_tent.ts",
         "packages/client/src/cl_newfx.ts",
         "packages/renderer-three/src/refresh-entity-sync.ts",
@@ -33917,14 +33917,14 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "CL_CheckPredictionError",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "CL_CheckPredictionError",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "CL_CheckPredictionError",
           "kind": "function"
         }
@@ -33944,8 +33944,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -33954,19 +33954,19 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "frame",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "frame",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "frame",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "frame",
           "kind": "constant"
         }
@@ -33986,8 +33986,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_pred' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_pred' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -33996,19 +33996,19 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "delta",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "delta",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "delta",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "delta",
           "kind": "constant"
         }
@@ -34028,8 +34028,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_pred' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_pred' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34038,9 +34038,9 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "i",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": null,
       "tsSymbolMatches": [],
@@ -34059,8 +34059,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_pred' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_pred' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34069,14 +34069,14 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "len",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "len",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "len",
           "kind": "constant"
         }
@@ -34096,8 +34096,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34106,14 +34106,14 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "CL_ClipMoveToEntities",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "CL_ClipMoveToEntities",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "CL_ClipMoveToEntities",
           "kind": "function"
         }
@@ -34133,8 +34133,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34143,19 +34143,19 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "trace",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "trace",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "trace",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "trace",
           "kind": "constant"
         }
@@ -34175,8 +34175,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_pred' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_pred' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34185,14 +34185,14 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "headnode",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "headnode",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "headnode",
           "kind": "constant"
         }
@@ -34212,8 +34212,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34222,14 +34222,14 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "angles",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "angles",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "angles",
           "kind": "constant"
         }
@@ -34249,8 +34249,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34259,24 +34259,24 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "ent",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "ent",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "ent",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "ent",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "ent",
           "kind": "constant"
         }
@@ -34296,8 +34296,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_pred' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_pred' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34306,9 +34306,9 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "num",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": null,
       "tsSymbolMatches": [],
@@ -34327,8 +34327,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_pred' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_pred' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34337,19 +34337,19 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "cmodel",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "cmodel",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "cmodel",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "cmodel",
           "kind": "constant"
         }
@@ -34369,8 +34369,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_pred' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_pred' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34379,9 +34379,9 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "tr",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": null,
       "tsSymbolMatches": [],
@@ -34400,8 +34400,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_pred' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_pred' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34410,14 +34410,14 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "CL_PMTrace",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "CL_PMTrace",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "CL_PMTrace",
           "kind": "function"
         }
@@ -34437,8 +34437,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34447,9 +34447,9 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "t",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": null,
       "tsSymbolMatches": [],
@@ -34468,8 +34468,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_pred' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_pred' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34478,14 +34478,14 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "CL_PMpointcontents",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "CL_PMpointcontents",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "CL_PMpointcontents",
           "kind": "function"
         }
@@ -34505,8 +34505,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34515,9 +34515,9 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "i",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": null,
       "tsSymbolMatches": [],
@@ -34536,8 +34536,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_pred' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_pred' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34546,24 +34546,24 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "ent",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "ent",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "ent",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "ent",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "ent",
           "kind": "constant"
         }
@@ -34583,8 +34583,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_pred' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_pred' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34593,9 +34593,9 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "num",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": null,
       "tsSymbolMatches": [],
@@ -34614,8 +34614,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_pred' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_pred' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34624,19 +34624,19 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "cmodel",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "cmodel",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "cmodel",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "cmodel",
           "kind": "constant"
         }
@@ -34656,8 +34656,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_pred' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_pred' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34666,14 +34666,14 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "contents",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "contents",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "contents",
           "kind": "constant"
         }
@@ -34693,8 +34693,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34703,14 +34703,14 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "CL_PredictMovement",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "CL_PredictMovement",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "CL_PredictMovement",
           "kind": "function"
         }
@@ -34730,8 +34730,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34740,19 +34740,19 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "frame",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "frame",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "frame",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "frame",
           "kind": "constant"
         }
@@ -34772,8 +34772,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_pred' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_pred' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34782,19 +34782,19 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "oldframe",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "oldframe",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "oldframe",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "oldframe",
           "kind": "constant"
         }
@@ -34814,8 +34814,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_pred' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_pred' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34824,9 +34824,9 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "cmd",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": null,
       "tsSymbolMatches": [],
@@ -34845,8 +34845,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_pred' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_pred' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34855,14 +34855,14 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "pm",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "pm",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "pm",
           "kind": "constant"
         }
@@ -34882,8 +34882,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34892,9 +34892,9 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "i",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": null,
       "tsSymbolMatches": [],
@@ -34913,8 +34913,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_pred' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_pred' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34923,14 +34923,14 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "step",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "step",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "step",
           "kind": "constant"
         }
@@ -34950,8 +34950,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -34960,14 +34960,14 @@
       "sourcePath": "Quake-2-master/client/cl_pred.c",
       "sourceSymbol": "oldz",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_pred.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts"
+        "packages/client/src/cl_pred.ts"
       ],
       "tsSymbol": "oldz",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_pred.ts",
           "symbol": "oldz",
           "kind": "constant"
         }
@@ -34987,8 +34987,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_pred'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_pred'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:wrong-name"
       ],
       "provisionalVerdict": "A redecouper"
@@ -45130,9 +45130,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "gun_frame",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45160,8 +45160,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_view'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_view'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -45170,9 +45170,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "crosshair",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45181,7 +45181,7 @@
       "tsSymbol": "crosshair",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "crosshair",
           "kind": "constant"
         }
@@ -45216,9 +45216,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "cl_testparticles",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45246,8 +45246,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_view'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_view'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -45256,9 +45256,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "cl_testentities",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45286,8 +45286,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_view'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_view'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -45296,9 +45296,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "cl_testlights",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45326,8 +45326,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_view'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_view'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -45336,9 +45336,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "cl_testblend",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45366,8 +45366,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_view'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_view'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -45376,9 +45376,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "cl_stats",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45406,8 +45406,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_view'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_view'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -45416,9 +45416,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "r_numdlights",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45446,8 +45446,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_view'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_view'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -45456,9 +45456,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "r_numentities",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45486,8 +45486,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_view'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_view'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -45496,9 +45496,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "r_numparticles",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45526,8 +45526,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_view'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_view'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -45536,9 +45536,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "num_cl_weaponmodels",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45566,8 +45566,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_view'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_view'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -45576,9 +45576,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "V_ClearScene",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45587,7 +45587,7 @@
       "tsSymbol": "V_ClearScene",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "V_ClearScene",
           "kind": "function"
         }
@@ -45622,9 +45622,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "V_AddEntity",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45633,7 +45633,7 @@
       "tsSymbol": "V_AddEntity",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "V_AddEntity",
           "kind": "function"
         }
@@ -45668,9 +45668,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "V_AddParticle",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45679,7 +45679,7 @@
       "tsSymbol": "V_AddParticle",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "V_AddParticle",
           "kind": "function"
         }
@@ -45714,9 +45714,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "V_AddLight",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45725,7 +45725,7 @@
       "tsSymbol": "V_AddLight",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "V_AddLight",
           "kind": "function"
         }
@@ -45760,9 +45760,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "V_AddLightStyle",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45771,7 +45771,7 @@
       "tsSymbol": "V_AddLightStyle",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "V_AddLightStyle",
           "kind": "function"
         }
@@ -45806,9 +45806,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "V_TestParticles",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45817,7 +45817,7 @@
       "tsSymbol": "V_TestParticles",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "V_TestParticles",
           "kind": "function"
         }
@@ -45852,9 +45852,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "V_TestEntities",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45863,7 +45863,7 @@
       "tsSymbol": "V_TestEntities",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "V_TestEntities",
           "kind": "function"
         }
@@ -45898,9 +45898,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "V_TestLights",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45909,7 +45909,7 @@
       "tsSymbol": "V_TestLights",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "V_TestLights",
           "kind": "function"
         }
@@ -45944,9 +45944,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "CL_PrepRefresh",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -45955,7 +45955,7 @@
       "tsSymbol": "CL_PrepRefresh",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "CL_PrepRefresh",
           "kind": "function"
         }
@@ -45990,9 +45990,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "mapname",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -46001,7 +46001,7 @@
       "tsSymbol": "mapname",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "mapname",
           "kind": "constant"
         }
@@ -46036,9 +46036,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "i",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -46082,9 +46082,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "name",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -46098,12 +46098,12 @@
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "name",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "name",
           "kind": "constant"
         }
@@ -46128,8 +46128,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_view'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_view'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -46138,9 +46138,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "rotate",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -46168,8 +46168,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_view'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_view'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -46178,9 +46178,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "axis",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -46208,8 +46208,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_view'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_view'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -46218,9 +46218,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "CalcFov",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -46229,7 +46229,7 @@
       "tsSymbol": "CalcFov",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "CalcFov",
           "kind": "function"
         }
@@ -46264,9 +46264,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "a",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -46275,7 +46275,7 @@
       "tsSymbol": "a",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "a",
           "kind": "constant"
         }
@@ -46310,9 +46310,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "x",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -46321,12 +46321,12 @@
       "tsSymbol": "x",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "x",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "x",
           "kind": "constant"
         }
@@ -46351,8 +46351,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_view'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_view'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -46361,9 +46361,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "V_Gun_Next_f",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -46372,7 +46372,7 @@
       "tsSymbol": "V_Gun_Next_f",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "V_Gun_Next_f",
           "kind": "function"
         }
@@ -46407,9 +46407,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "V_Gun_Prev_f",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -46418,7 +46418,7 @@
       "tsSymbol": "V_Gun_Prev_f",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "V_Gun_Prev_f",
           "kind": "function"
         }
@@ -46453,9 +46453,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "V_Gun_Model_f",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -46464,7 +46464,7 @@
       "tsSymbol": "V_Gun_Model_f",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "V_Gun_Model_f",
           "kind": "function"
         }
@@ -46499,9 +46499,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "name",
       "symbolKind": "global",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -46515,12 +46515,12 @@
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "name",
           "kind": "constant"
         },
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "name",
           "kind": "constant"
         }
@@ -46545,8 +46545,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_view'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_view'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -46555,9 +46555,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "SCR_DrawCrosshair",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -46566,7 +46566,7 @@
       "tsSymbol": "SCR_DrawCrosshair",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "SCR_DrawCrosshair",
           "kind": "function"
         }
@@ -46601,9 +46601,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "V_RenderView",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -46612,7 +46612,7 @@
       "tsSymbol": "V_RenderView",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "V_RenderView",
           "kind": "function"
         }
@@ -46647,9 +46647,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "entitycmpfnc",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -46677,8 +46677,8 @@
         "declared-target-not-strict-basename",
         "header:stub marker detected",
         "header:temporary marker detected",
-        "name:primary-basename 'view' differs from source basename 'cl_view'",
-        "name:primary basename 'view' looks modernized or abstract",
+        "name:primary-basename 'cl_view' differs from source basename 'cl_view'",
+        "name:primary basename 'cl_view' looks modernized or abstract",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -46687,9 +46687,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "V_Viewpos_f",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -46698,7 +46698,7 @@
       "tsSymbol": "V_Viewpos_f",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "V_Viewpos_f",
           "kind": "function"
         }
@@ -46733,9 +46733,9 @@
       "sourcePath": "Quake-2-master/client/cl_view.c",
       "sourceSymbol": "V_Init",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/view.ts",
+      "primaryTsTarget": "packages/client/src/cl_view.ts",
       "declaredTsTargets": [
-        "packages/client/src/view.ts",
+        "packages/client/src/cl_view.ts",
         "packages/client/src/refresh.ts",
         "packages/client/src/menu-player-config.ts",
         "apps/web/src/local-client-controller.ts",
@@ -46744,7 +46744,7 @@
       "tsSymbol": "V_Init",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/view.ts",
+          "file": "packages/client/src/cl_view.ts",
           "symbol": "V_Init",
           "kind": "function"
         }
@@ -103140,9 +103140,9 @@
       "sourcePath": "Quake-2-master/client/sound.h",
       "sourceSymbol": "S_Init",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/sound-public.ts",
+      "primaryTsTarget": "packages/client/src/sound.ts",
       "declaredTsTargets": [
-        "packages/client/src/sound-public.ts",
+        "packages/client/src/sound.ts",
         "packages/client/src/snd_loc.ts",
         "packages/client/src/snd_dma.ts",
         "packages/client/src/index.ts"
@@ -103155,7 +103155,7 @@
           "kind": "function"
         },
         {
-          "file": "packages/client/src/sound-public.ts",
+          "file": "packages/client/src/sound.ts",
           "symbol": "S_Init",
           "kind": "function"
         }
@@ -103171,7 +103171,7 @@
       "findings": [
         "multiple-declared-ts-targets",
         "declared-target-not-strict-basename",
-        "name:primary-basename 'sound-public' differs from source basename 'sound'",
+        "name:primary-basename 'sound' differs from source basename 'sound'",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -103180,9 +103180,9 @@
       "sourcePath": "Quake-2-master/client/sound.h",
       "sourceSymbol": "S_Shutdown",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/sound-public.ts",
+      "primaryTsTarget": "packages/client/src/sound.ts",
       "declaredTsTargets": [
-        "packages/client/src/sound-public.ts",
+        "packages/client/src/sound.ts",
         "packages/client/src/snd_loc.ts",
         "packages/client/src/snd_dma.ts",
         "packages/client/src/index.ts"
@@ -103195,7 +103195,7 @@
           "kind": "function"
         },
         {
-          "file": "packages/client/src/sound-public.ts",
+          "file": "packages/client/src/sound.ts",
           "symbol": "S_Shutdown",
           "kind": "function"
         }
@@ -103211,7 +103211,7 @@
       "findings": [
         "multiple-declared-ts-targets",
         "declared-target-not-strict-basename",
-        "name:primary-basename 'sound-public' differs from source basename 'sound'",
+        "name:primary-basename 'sound' differs from source basename 'sound'",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -103220,9 +103220,9 @@
       "sourcePath": "Quake-2-master/client/sound.h",
       "sourceSymbol": "S_StartSound",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/sound-public.ts",
+      "primaryTsTarget": "packages/client/src/sound.ts",
       "declaredTsTargets": [
-        "packages/client/src/sound-public.ts",
+        "packages/client/src/sound.ts",
         "packages/client/src/snd_loc.ts",
         "packages/client/src/snd_dma.ts",
         "packages/client/src/index.ts"
@@ -103235,7 +103235,7 @@
           "kind": "function"
         },
         {
-          "file": "packages/client/src/sound-public.ts",
+          "file": "packages/client/src/sound.ts",
           "symbol": "S_StartSound",
           "kind": "function"
         }
@@ -103251,7 +103251,7 @@
       "findings": [
         "multiple-declared-ts-targets",
         "declared-target-not-strict-basename",
-        "name:primary-basename 'sound-public' differs from source basename 'sound'",
+        "name:primary-basename 'sound' differs from source basename 'sound'",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -103260,9 +103260,9 @@
       "sourcePath": "Quake-2-master/client/sound.h",
       "sourceSymbol": "S_StartLocalSound",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/sound-public.ts",
+      "primaryTsTarget": "packages/client/src/sound.ts",
       "declaredTsTargets": [
-        "packages/client/src/sound-public.ts",
+        "packages/client/src/sound.ts",
         "packages/client/src/snd_loc.ts",
         "packages/client/src/snd_dma.ts",
         "packages/client/src/index.ts"
@@ -103275,7 +103275,7 @@
           "kind": "function"
         },
         {
-          "file": "packages/client/src/sound-public.ts",
+          "file": "packages/client/src/sound.ts",
           "symbol": "S_StartLocalSound",
           "kind": "function"
         }
@@ -103291,7 +103291,7 @@
       "findings": [
         "multiple-declared-ts-targets",
         "declared-target-not-strict-basename",
-        "name:primary-basename 'sound-public' differs from source basename 'sound'",
+        "name:primary-basename 'sound' differs from source basename 'sound'",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -103300,9 +103300,9 @@
       "sourcePath": "Quake-2-master/client/sound.h",
       "sourceSymbol": "S_RawSamples",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/sound-public.ts",
+      "primaryTsTarget": "packages/client/src/sound.ts",
       "declaredTsTargets": [
-        "packages/client/src/sound-public.ts",
+        "packages/client/src/sound.ts",
         "packages/client/src/snd_loc.ts",
         "packages/client/src/snd_dma.ts",
         "packages/client/src/index.ts"
@@ -103315,7 +103315,7 @@
           "kind": "function"
         },
         {
-          "file": "packages/client/src/sound-public.ts",
+          "file": "packages/client/src/sound.ts",
           "symbol": "S_RawSamples",
           "kind": "function"
         }
@@ -103331,7 +103331,7 @@
       "findings": [
         "multiple-declared-ts-targets",
         "declared-target-not-strict-basename",
-        "name:primary-basename 'sound-public' differs from source basename 'sound'",
+        "name:primary-basename 'sound' differs from source basename 'sound'",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -103340,9 +103340,9 @@
       "sourcePath": "Quake-2-master/client/sound.h",
       "sourceSymbol": "S_StopAllSounds",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/sound-public.ts",
+      "primaryTsTarget": "packages/client/src/sound.ts",
       "declaredTsTargets": [
-        "packages/client/src/sound-public.ts",
+        "packages/client/src/sound.ts",
         "packages/client/src/snd_loc.ts",
         "packages/client/src/snd_dma.ts",
         "packages/client/src/index.ts"
@@ -103355,7 +103355,7 @@
           "kind": "function"
         },
         {
-          "file": "packages/client/src/sound-public.ts",
+          "file": "packages/client/src/sound.ts",
           "symbol": "S_StopAllSounds",
           "kind": "function"
         }
@@ -103371,7 +103371,7 @@
       "findings": [
         "multiple-declared-ts-targets",
         "declared-target-not-strict-basename",
-        "name:primary-basename 'sound-public' differs from source basename 'sound'",
+        "name:primary-basename 'sound' differs from source basename 'sound'",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -103380,9 +103380,9 @@
       "sourcePath": "Quake-2-master/client/sound.h",
       "sourceSymbol": "S_Update",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/sound-public.ts",
+      "primaryTsTarget": "packages/client/src/sound.ts",
       "declaredTsTargets": [
-        "packages/client/src/sound-public.ts",
+        "packages/client/src/sound.ts",
         "packages/client/src/snd_loc.ts",
         "packages/client/src/snd_dma.ts",
         "packages/client/src/index.ts"
@@ -103395,7 +103395,7 @@
           "kind": "function"
         },
         {
-          "file": "packages/client/src/sound-public.ts",
+          "file": "packages/client/src/sound.ts",
           "symbol": "S_Update",
           "kind": "function"
         }
@@ -103411,7 +103411,7 @@
       "findings": [
         "multiple-declared-ts-targets",
         "declared-target-not-strict-basename",
-        "name:primary-basename 'sound-public' differs from source basename 'sound'",
+        "name:primary-basename 'sound' differs from source basename 'sound'",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -103420,9 +103420,9 @@
       "sourcePath": "Quake-2-master/client/sound.h",
       "sourceSymbol": "S_Activate",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/sound-public.ts",
+      "primaryTsTarget": "packages/client/src/sound.ts",
       "declaredTsTargets": [
-        "packages/client/src/sound-public.ts",
+        "packages/client/src/sound.ts",
         "packages/client/src/snd_loc.ts",
         "packages/client/src/snd_dma.ts",
         "packages/client/src/index.ts"
@@ -103430,7 +103430,7 @@
       "tsSymbol": "S_Activate",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/sound-public.ts",
+          "file": "packages/client/src/sound.ts",
           "symbol": "S_Activate",
           "kind": "function"
         }
@@ -103455,9 +103455,9 @@
       "sourcePath": "Quake-2-master/client/sound.h",
       "sourceSymbol": "S_BeginRegistration",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/sound-public.ts",
+      "primaryTsTarget": "packages/client/src/sound.ts",
       "declaredTsTargets": [
-        "packages/client/src/sound-public.ts",
+        "packages/client/src/sound.ts",
         "packages/client/src/snd_loc.ts",
         "packages/client/src/snd_dma.ts",
         "packages/client/src/index.ts"
@@ -103470,7 +103470,7 @@
           "kind": "function"
         },
         {
-          "file": "packages/client/src/sound-public.ts",
+          "file": "packages/client/src/sound.ts",
           "symbol": "S_BeginRegistration",
           "kind": "function"
         }
@@ -103486,7 +103486,7 @@
       "findings": [
         "multiple-declared-ts-targets",
         "declared-target-not-strict-basename",
-        "name:primary-basename 'sound-public' differs from source basename 'sound'",
+        "name:primary-basename 'sound' differs from source basename 'sound'",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -103495,9 +103495,9 @@
       "sourcePath": "Quake-2-master/client/sound.h",
       "sourceSymbol": "S_RegisterSound",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/sound-public.ts",
+      "primaryTsTarget": "packages/client/src/sound.ts",
       "declaredTsTargets": [
-        "packages/client/src/sound-public.ts",
+        "packages/client/src/sound.ts",
         "packages/client/src/snd_loc.ts",
         "packages/client/src/snd_dma.ts",
         "packages/client/src/index.ts"
@@ -103510,7 +103510,7 @@
           "kind": "function"
         },
         {
-          "file": "packages/client/src/sound-public.ts",
+          "file": "packages/client/src/sound.ts",
           "symbol": "S_RegisterSound",
           "kind": "function"
         }
@@ -103526,7 +103526,7 @@
       "findings": [
         "multiple-declared-ts-targets",
         "declared-target-not-strict-basename",
-        "name:primary-basename 'sound-public' differs from source basename 'sound'",
+        "name:primary-basename 'sound' differs from source basename 'sound'",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -103535,9 +103535,9 @@
       "sourcePath": "Quake-2-master/client/sound.h",
       "sourceSymbol": "S_EndRegistration",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/sound-public.ts",
+      "primaryTsTarget": "packages/client/src/sound.ts",
       "declaredTsTargets": [
-        "packages/client/src/sound-public.ts",
+        "packages/client/src/sound.ts",
         "packages/client/src/snd_loc.ts",
         "packages/client/src/snd_dma.ts",
         "packages/client/src/index.ts"
@@ -103550,7 +103550,7 @@
           "kind": "function"
         },
         {
-          "file": "packages/client/src/sound-public.ts",
+          "file": "packages/client/src/sound.ts",
           "symbol": "S_EndRegistration",
           "kind": "function"
         }
@@ -103566,7 +103566,7 @@
       "findings": [
         "multiple-declared-ts-targets",
         "declared-target-not-strict-basename",
-        "name:primary-basename 'sound-public' differs from source basename 'sound'",
+        "name:primary-basename 'sound' differs from source basename 'sound'",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -103575,9 +103575,9 @@
       "sourcePath": "Quake-2-master/client/sound.h",
       "sourceSymbol": "S_FindName",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/sound-public.ts",
+      "primaryTsTarget": "packages/client/src/sound.ts",
       "declaredTsTargets": [
-        "packages/client/src/sound-public.ts",
+        "packages/client/src/sound.ts",
         "packages/client/src/snd_loc.ts",
         "packages/client/src/snd_dma.ts",
         "packages/client/src/index.ts"
@@ -103590,7 +103590,7 @@
           "kind": "function"
         },
         {
-          "file": "packages/client/src/sound-public.ts",
+          "file": "packages/client/src/sound.ts",
           "symbol": "S_FindName",
           "kind": "function"
         }
@@ -103606,7 +103606,7 @@
       "findings": [
         "multiple-declared-ts-targets",
         "declared-target-not-strict-basename",
-        "name:primary-basename 'sound-public' differs from source basename 'sound'",
+        "name:primary-basename 'sound' differs from source basename 'sound'",
         "phase02-structural-status:split-undocumented"
       ],
       "provisionalVerdict": "A redecouper"
@@ -103615,9 +103615,9 @@
       "sourcePath": "Quake-2-master/client/sound.h",
       "sourceSymbol": "CL_GetEntitySoundOrigin",
       "symbolKind": "function",
-      "primaryTsTarget": "packages/client/src/sound-public.ts",
+      "primaryTsTarget": "packages/client/src/sound.ts",
       "declaredTsTargets": [
-        "packages/client/src/sound-public.ts",
+        "packages/client/src/sound.ts",
         "packages/client/src/snd_loc.ts",
         "packages/client/src/snd_dma.ts",
         "packages/client/src/index.ts"
@@ -103625,7 +103625,7 @@
       "tsSymbol": "CL_GetEntitySoundOrigin",
       "tsSymbolMatches": [
         {
-          "file": "packages/client/src/sound-public.ts",
+          "file": "packages/client/src/sound.ts",
           "symbol": "CL_GetEntitySoundOrigin",
           "kind": "function"
         }
